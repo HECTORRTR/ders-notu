@@ -1,0 +1,6 @@
+node_modules/
+windows/out/
+windows/src/app/
+windows/package-lock.json
+windows/deneme.png
+*.zip

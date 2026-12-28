@@ -1,0 +1,7 @@
+{
+  "name": "ders-notu-derleme",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "deneme": "node deneme/dene.mjs" },
+  "devDependencies": { "@electron/packager": "20.3.1", "playwright-core": "1.66.1" }
+}
