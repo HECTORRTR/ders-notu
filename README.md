@@ -16,7 +16,7 @@ Notlar yalnızca o bilgisayarda durur, internete gönderilmez. Başka bilgisayar
 
 - `uygulama/`: programın arayüzü
 - `windows/`: Windows paketi ve denemesi
-- `.github/workflows/kurulum.yml`: kurulumu üretir, gerçek bir Windows'ta kurup dener, `v` ile başlayan etiketlerde yayına koyar
+- `.github/workflows/kurulum.yml`: kurulumu üretir, gerçek bir Windows'ta kurup dener, yeni bir sürüm (Release) yayımlanınca dosyaları o sürüme ekler
 
 ## Kullanılan açık kaynak parçalar
 
